@@ -42,6 +42,7 @@
   <name xml:lang="tr">Görevler</name>
   <name xml:lang="ug">ۋەزىپە</name>
   <name xml:lang="uk">Завдання</name>
+  <name xml:lang="uz">Vazifalar</name>
   <name xml:lang="zh-CN">Tasks 任务列表</name>
   <name xml:lang="zh-TW">Tasks</name>
   <summary>Organize your tasks</summary>
@@ -79,6 +80,7 @@
   <summary xml:lang="sv">Organisera dina uppgifter</summary>
   <summary xml:lang="tr">Görevlerinizi düzenleyin</summary>
   <summary xml:lang="uk">Упорядкуйте ваші завдання</summary>
+  <summary xml:lang="uz">Vazifalaringizni tartibga soling</summary>
   <summary xml:lang="zh-CN">组织您的任务</summary>
   <summary xml:lang="zh-TW">管理您的工作項目</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -119,6 +121,7 @@
   <developer_name xml:lang="tr">KDE Topluluğu, Felipe Kinoshita</developer_name>
   <developer_name xml:lang="ug">KDE جامائىتى، Felipe Kinoshita</developer_name>
   <developer_name xml:lang="uk">Спільнота KDE, Felipe Kinoshita</developer_name>
+  <developer_name xml:lang="uz">KDE hamjamiyati, Felipe Kinoshita</developer_name>
   <developer_name xml:lang="zh-CN">KDE Community, Felipe Kinoshita</developer_name>
   <developer_name xml:lang="zh-TW">KDE 社群、Felipe Kinoshita</developer_name>
   <description>
@@ -152,6 +155,7 @@
     <p xml:lang="sv">Uppgifter är ett enkelt uppgiftsprogram. Du kan lägga till, redigera och ta bort uppgifter, så sparar Uppgifter automatiskt ändringarna. Uppgifter fungerar på skrivbordet och på mobilen.</p>
     <p xml:lang="tr">Görevler, bir yapılacaklar uygulamasıdır. Görevler ekleyebilir, düzenleyebilir ve silebilirsiniz ve Görevler, değişikliklerinizi kendiliğinden kaydeder. Görevler, masaüstü ve taşınabilir aygıtlarda çalışır.</p>
     <p xml:lang="uk">«Завдання» є програмою для керування завданнями. Ви можете додавати, редагувати і вилучати записи завдань, і «Завдання» зберігатимуть внесені зміни автоматично. «Завдання» можуть працювати на робочих станціях і мобільних пристроях.</p>
+    <p xml:lang="uz">Vazifalar — bu işlar röyxati ilovasi. Vazifalarni qöşiş, tahrirlaş va öçirişingiz mumkin, ilova esa özgarişlarni avtomatik saqlaydi. Vazifalar kompyuter va mobil qurilmalarda işlaydi.</p>
     <p xml:lang="zh-TW">Tasks 是一個待辦事項應用程式。它讓您新增、編輯或刪除工作項目，並且會自動儲存您的變更。Tasks 支援桌面和手機。</p>
   </description>
   <screenshots>
@@ -193,6 +197,7 @@
       <caption xml:lang="tr">Görevler listesi</caption>
       <caption xml:lang="ug">ۋەزىپە تىزىمى</caption>
       <caption xml:lang="uk">Список завдань</caption>
+      <caption xml:lang="uz">Vazifalar röyxati</caption>
       <caption xml:lang="zh-CN">任务列表</caption>
       <caption xml:lang="zh-TW">工作項目列表</caption>
     </screenshot>
@@ -234,6 +239,7 @@
       <caption xml:lang="tr">Boş liste</caption>
       <caption xml:lang="ug">بوش تىزىم</caption>
       <caption xml:lang="uk">Порожній список</caption>
+      <caption xml:lang="uz">Böş röyxat</caption>
       <caption xml:lang="zh-CN">空列表</caption>
       <caption xml:lang="zh-TW">空白列表</caption>
     </screenshot>
