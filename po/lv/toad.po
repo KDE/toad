@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the toad package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: toad\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2025-03-12 17:16+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -95,7 +96,7 @@ msgstr "Palīdzība"
 #, kde-format
 msgctxt "@menu-action"
 msgid "Report Bug…"
-msgstr "Ziņot par kļūdu..."
+msgstr "Ziņot par kļūdu…"
 
 #: src/ui/GlobalMenu.qml:46
 #, kde-format
@@ -160,7 +161,7 @@ msgstr "Nekas nav atrasts"
 #: src/ui/TasksPage.qml:223
 #, kde-format
 msgid "All tasks completed!"
-msgstr "Visi uzdevumi ir izdarīti"
+msgstr "Visi uzdevumi ir paveikti!"
 
 #: src/ui/TasksPage.qml:225
 #, kde-format
